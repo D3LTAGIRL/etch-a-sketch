@@ -25,5 +25,9 @@ body {
 .drawing-pixel {
     background-color: white;
     flex: auto;
-    outline: 1px solid gray;
+    outline: 0px solid gray;
+}
+
+.drawing-pixel.black {
+    background-color: gray;
 }
